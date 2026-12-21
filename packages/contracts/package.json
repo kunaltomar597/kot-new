@@ -38,8 +38,8 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "prettier": "^3.9.9",
-    "tsx": "^4.23.15",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
     "yaml": "^2.9.1"
   }
 }
